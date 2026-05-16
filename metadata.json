@@ -1,0 +1,7 @@
+{
+  "uuid": "deploybar@dogan",
+  "name": "Deploybar",
+  "description": "A hello world menu bar app",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": ""
+}
